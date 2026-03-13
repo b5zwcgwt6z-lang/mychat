@@ -1,7 +1,8 @@
 import { useState } from "react";          // 01
 import "./App.css";                         // 02
 
-const API = "http://localhost:8000/chat";  // 03
+// const API = "http://localhost:8000/chat";  //
+const API = "https://mychat-4u5v.onrender.com/chat";  //
 
 export default function App() {            // 04
   const [msgs, setMsgs] = useState([]);   // 05
